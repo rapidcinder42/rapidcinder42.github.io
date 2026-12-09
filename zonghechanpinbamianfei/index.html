@@ -1,0 +1,886 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>综合产品_免费产品_综免费综合</title>
+<meta name="description" content="综合产品官方站点，汇聚免费产品与综免费综合服务，提供免费试用、产品评测、行业资讯与用户社区，帮助个人与企业高效选型、低成本落地。">
+<meta name="keywords" content="综合产品,免费产品,综免费综合">
+<meta name="author" content="综合产品">
+<link rel="canonical" href="https://www.zonghechanpin.example/">
+<meta property="og:title" content="综合产品_免费产品_综免费综合">
+<meta property="og:description" content="综合产品官方站点，汇聚免费产品与综免费综合服务，提供免费试用、产品评测、行业资讯与用户社区。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-dark:#134a9e;
+  --brand-light:#e8f1ff;
+  --accent:#00a884;
+  --accent-light:#e3f7f2;
+  --ink:#1b2230;
+  --ink-2:#3c4759;
+  --muted:#6b7686;
+  --line:#dde3ec;
+  --bg:#f7f9fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 4px 18px rgba(24,42,74,.08);
+  --shadow-hover:0 10px 30px rgba(24,42,74,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;color:var(--ink)}
+h1{font-size:clamp(1.6rem,3.4vw,2.6rem)}
+h2{font-size:clamp(1.35rem,2.4vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.7vw,1.25rem)}
+p{margin:0 0 1em}
+ul{margin:0 0 1em;padding-left:1.2em}
+.container{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99}
+.skip:focus{left:8px;top:8px}
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:saturate(160%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:64px}
+.logo{font-weight:800;font-size:1.22rem;color:var(--brand-dark);letter-spacing:.5px;display:flex;align-items:center;gap:.5rem}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));display:inline-block}
+nav.main ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0}
+nav.main a{color:var(--ink-2);font-size:.95rem;font-weight:500;padding:.35rem 0;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+nav.main a:hover,nav.main a:focus-visible{color:var(--brand);text-decoration:none;border-color:var(--brand);outline:none}
+.nav-actions{display:flex;align-items:center;gap:.6rem}
+.btn{
+  display:inline-block;border:1px solid transparent;border-radius:10px;
+  padding:.55rem 1.15rem;font-size:.92rem;font-weight:600;cursor:pointer;
+  transition:transform .15s,background .2s,box-shadow .2s,color .2s;
+  font-family:inherit;
+}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-dark);text-decoration:none;box-shadow:0 6px 16px rgba(31,111,235,.32)}
+.btn-ghost{background:transparent;color:var(--brand);border-color:var(--brand)}
+.btn-ghost:hover{background:var(--brand-light);text-decoration:none}
+.btn-accent{background:var(--accent);color:#fff}
+.btn-accent:hover{background:#00876b;text-decoration:none}
+.btn:focus-visible{outline:3px solid rgba(31,111,235,.45);outline-offset:2px}
+.menu-toggle{display:none;background:none;border:1px solid var(--line);border-radius:10px;width:42px;height:38px;cursor:pointer;padding:0;align-items:center;justify-content:center;flex-direction:column;gap:4px}
+.menu-toggle span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+.menu-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.menu-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.menu-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+/* hero */
+.hero{
+  background:
+    radial-gradient(circle at 88% 12%,rgba(0,168,132,.16),transparent 46%),
+    radial-gradient(circle at 6% 88%,rgba(31,111,235,.14),transparent 52%),
+    linear-gradient(160deg,#f2f7ff 0%,#f7f9fc 58%,#eef7f4 100%);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.6rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3.4rem);align-items:center}
+.eyebrow{display:inline-block;background:var(--accent-light);color:#007560;font-size:.8rem;font-weight:700;letter-spacing:.08em;padding:.35em .9em;border-radius:999px;margin-bottom:1rem}
+.hero h1{color:var(--brand-dark)}
+.hero p.lead{color:var(--ink-2);font-size:clamp(1rem,1.4vw,1.12rem);max-width:34em}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem}
+.hero-stats div strong{display:block;font-size:1.45rem;color:var(--brand-dark)}
+.hero-stats div span{font-size:.85rem;color:var(--muted)}
+.hero-card{
+  background:var(--card);border-radius:18px;box-shadow:var(--shadow);
+  padding:1.2rem;border:1px solid var(--line);
+}
+.hero-card img{border-radius:12px}
+.hero-card figcaption{font-size:.82rem;color:var(--muted);margin-top:.7rem;text-align:center}
+/* sections */
+section{padding:clamp(2.4rem,5.5vw,4.2rem) 0}
+.section-head{max-width:46rem;margin-bottom:2rem}
+.section-head p{color:var(--muted);margin:0}
+.section-head h2{position:relative;padding-bottom:.4rem}
+.section-head h2::after{content:"";position:absolute;left:0;bottom:0;width:52px;height:4px;border-radius:3px;background:linear-gradient(90deg,var(--brand),var(--accent))}
+.alt-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+/* cards grid */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#c4d6f4}
+.card h3 a{color:var(--ink)}
+.card h3 a:hover{color:var(--brand)}
+.card p{color:var(--ink-2);font-size:.95rem;margin-bottom:.8rem}
+.tag{
+  display:inline-block;font-size:.75rem;font-weight:700;color:var(--brand);background:var(--brand-light);
+  padding:.18em .7em;border-radius:999px;margin-bottom:.7rem;
+}
+.tag-green{color:#007560;background:var(--accent-light)}
+.meta{font-size:.8rem;color:var(--muted)}
+/* product rows */
+.search-bar{display:flex;gap:.6rem;margin-bottom:1.6rem;flex-wrap:wrap}
+.search-bar input{
+  flex:1 1 260px;padding:.7rem 1rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.95rem;font-family:inherit;background:#fff;color:var(--ink);
+}
+.search-bar input:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand)}
+.filter-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.8rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.4rem 1rem;font-size:.86rem;cursor:pointer;font-family:inherit;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.product-card{display:flex;flex-direction:column}
+.product-card img{border-radius:10px;margin-bottom:1rem;aspect-ratio:16/9;object-fit:cover}
+.product-card .price{font-weight:800;color:var(--accent);font-size:1rem;margin-bottom:.6rem}
+.product-card .price small{color:var(--muted);font-weight:500;font-size:.78rem}
+.empty-tip{display:none;color:var(--muted);text-align:center;padding:2rem 0}
+/* feature list */
+.feature-list{list-style:none;padding:0;display:grid;gap:1rem}
+.feature-list li{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem 1.2rem;
+  display:flex;gap:.9rem;align-items:flex-start;
+}
+.feature-list .ico{
+  flex:0 0 38px;height:38px;border-radius:10px;background:var(--brand-light);color:var(--brand);
+  display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1rem;
+}
+/* article */
+.article-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:clamp(1.3rem,3vw,2.2rem);box-shadow:var(--shadow)}
+.article-box h3{margin-top:1.4em}
+.article-box h3:first-child{margin-top:0}
+.article-box p,.article-box li{color:var(--ink-2)}
+.article-meta{display:flex;flex-wrap:wrap;gap:1rem;font-size:.85rem;color:var(--muted);margin-bottom:1.2rem;border-bottom:1px solid var(--line);padding-bottom:.9rem}
+.actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.2rem}
+.action-btn{
+  display:inline-flex;align-items:center;gap:.4rem;background:#f1f5fb;border:1px solid var(--line);
+  border-radius:999px;padding:.4rem 1rem;font-size:.86rem;color:var(--ink-2);cursor:pointer;
+  font-family:inherit;transition:.2s;
+}
+.action-btn:hover{border-color:var(--brand);color:var(--brand)}
+.action-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.action-btn.active-green{background:var(--accent);border-color:var(--accent);color:#fff}
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:1rem;
+  font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .arrow{transition:transform .25s;color:var(--brand);font-size:.8rem}
+.faq-q[aria-expanded="true"] .arrow{transform:rotate(180deg)}
+.faq-a{padding:0 1.2rem;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease}
+.faq-a p{color:var(--ink-2);font-size:.94rem}
+.faq-item.open .faq-a{padding-bottom:1rem}
+/* quote / stats band */
+.band{
+  background:linear-gradient(135deg,var(--brand-dark),#1a7f77);
+  color:#fff;border-radius:18px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;
+}
+.band div strong{display:block;font-size:clamp(1.5rem,3vw,2.1rem);color:#fff}
+.band div span{font-size:.86rem;color:rgba(255,255,255,.82)}
+/* footer */
+footer.site{background:#101826;color:#c6cfdd;padding:clamp(2.4rem,5vw,3.6rem) 0 1.6rem;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem}
+footer.site h4{color:#fff;font-size:1rem;margin-bottom:1rem}
+footer.site a{color:#aebbd0;font-size:.9rem}
+footer.site a:hover{color:#fff}
+footer.site ul{list-style:none;padding:0;display:grid;gap:.5rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;font-size:.82rem;color:#8b98ad;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between}
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#101826;color:#fff;padding:.7rem 1.4rem;border-radius:10px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:120;box-shadow:0 10px 30px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(12,20,34,.55);display:none;align-items:center;justify-content:center;
+  padding:1rem;z-index:110;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:16px;max-width:460px;width:100%;padding:1.6rem;position:relative;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.modal h3{margin-bottom:.6rem}
+.modal p{color:var(--ink-2);font-size:.94rem}
+.modal .close{
+  position:absolute;right:.9rem;top:.7rem;background:none;border:0;font-size:1.4rem;line-height:1;color:var(--muted);cursor:pointer;padding:.2rem .4rem;
+}
+.modal .close:hover{color:var(--ink)}
+.modal input,.modal textarea{
+  width:100%;padding:.65rem .9rem;border:1px solid var(--line);border-radius:9px;font-family:inherit;font-size:.94rem;margin-bottom:.8rem;
+}
+.modal input:focus,.modal textarea:focus{outline:2px solid var(--brand);border-color:var(--brand)}
+/* back to top */
+#toTop{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(31,111,235,.4);opacity:0;pointer-events:none;transition:.3s;z-index:100;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-dark)}
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .band{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .menu-toggle{display:flex}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;box-shadow:0 12px 24px rgba(24,42,74,.1);
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:0;padding:.6rem 0}
+  nav.main li{border-bottom:1px solid var(--line)}
+  nav.main li:last-child{border-bottom:0}
+  nav.main a{display:block;padding:.85rem 6vw;border-bottom:0}
+  nav.main a:hover{border-bottom:0;background:var(--brand-light)}
+  .nav-actions .btn-ghost{display:none}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr}
+  .band{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.2rem}
+  .article-meta{gap:.6rem}
+}
+@media (max-width:480px){
+  .band{grid-template-columns:1fr}
+  .hero-cta .btn{width:100%;text-align:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="container nav-wrap">
+    <a href="#top" class="logo" aria-label="综合产品首页"><span class="dot"></span>综合产品</a>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#service">核心服务</a></li>
+        <li><a href="#free">免费产品</a></li>
+        <li><a href="#insight">综免费综合</a></li>
+        <li><a href="#case">应用场景</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <button class="btn btn-ghost" type="button" data-modal="modal-join">免费入驻</button>
+      <button class="btn btn-primary" type="button" data-modal="modal-join">立即体验</button>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">综合产品 · 官方平台</span>
+        <h1>综合产品：把免费产品与综免费综合能力装进一套体系</h1>
+        <p class="lead">综合产品以统一目录、统一账号与统一数据视图，把分散的工具、资源与服务汇聚成一条清晰的使用路径。免费产品先行试用，综免费综合方案按需扩展，让个人创作者与中小团队都能以更低门槛启动项目。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#free">浏览免费产品</a>
+          <a class="btn btn-ghost" href="#insight">了解综免费综合</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>120+</strong><span>综合产品目录条目</span></div>
+          <div><strong>48 项</strong><span>长期开放免费产品</span></div>
+          <div><strong>3.6 万</strong><span>综免费综合活跃用户</span></div>
+          <div><strong>99.9%</strong><span>平台服务可用率</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=900&q=70" alt="综合产品团队围桌讨论免费产品与综免费综合方案" width="900" height="600" loading="eager">
+        <figcaption>综合产品团队协作现场：从需求梳理到免费产品试用评估</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="service">
+    <div class="container">
+      <div class="section-head">
+        <h2>综合产品的三层服务结构</h2>
+        <p>综合产品不是简单堆叠工具，而是把选型、试用与落地拆成可验证的三层结构，让每一个免费产品入口都能通向完整的综免费综合体验。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag">第一层 · 目录</span>
+          <h3>综合产品统一目录</h3>
+          <p>按办公协同、内容创作、数据分析、客户服务四大方向整理综合产品条目，每条均标注适用规模、上手难度与免费额度，减少反复比价的时间成本。</p>
+          <p class="meta">覆盖 12 个行业场景 · 每季度更新目录</p>
+        </article>
+        <article class="card">
+          <span class="tag tag-green">第二层 · 试用</span>
+          <h3>免费产品先行验证</h3>
+          <p>免费产品并非阉割版，而是完整保留核心功能，仅在并发量与存储空间上设限。团队可先用免费产品跑通真实流程，再决定是否升级综免费综合套餐。</p>
+          <p class="meta">48 项免费产品 · 无需绑定支付方式</p>
+        </article>
+        <article class="card">
+          <span class="tag">第三层 · 扩展</span>
+          <h3>综免费综合按需组合</h3>
+          <p>综免费综合把免费产品与付费模块放在同一控制台，按团队实际用量动态组合，避免为闲置席位付费；迁移数据可在同一账号内无缝完成。</p>
+          <p class="meta">按量计费 · 支持随时回退免费产品</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt-bg" id="free">
+    <div class="container">
+      <div class="section-head">
+        <h2>免费产品精选：可搜索、可筛选的开放清单</h2>
+        <p>输入关键词或点击标签，实时查看综合产品目录中的免费产品。所有条目均可免费开通，综免费综合用户享有更高额度。</p>
+      </div>
+      <div class="search-bar">
+        <input type="search" id="productSearch" placeholder="搜索免费产品，例如：协作、数据、表格、客服" aria-label="搜索免费产品">
+        <button class="btn btn-primary" type="button" id="searchBtn">搜索</button>
+      </div>
+      <div class="filter-tags" role="group" aria-label="免费产品分类筛选">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-filter="协作" aria-pressed="false">协作办公</button>
+        <button class="chip" type="button" data-filter="数据" aria-pressed="false">数据分析</button>
+        <button class="chip" type="button" data-filter="创作" aria-pressed="false">内容创作</button>
+        <button class="chip" type="button" data-filter="客服" aria-pressed="false">客户服务</button>
+      </div>
+      <div class="grid grid-3" id="productGrid">
+        <article class="card product-card" data-cat="协作 数据" data-title="综合产品团队协作空间 免费产品">
+          <img src="https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=700&q=70" alt="综合产品团队协作空间免费产品界面示意图" loading="lazy" width="700" height="394">
+          <span class="tag">协作办公</span>
+          <h3>团队协作空间</h3>
+          <p>任务看板、文档共写与会议纪要三合一，免费产品版本支持 10 人团队与 5GB 附件空间，适合小团队起步。</p>
+          <div class="price">￥0 <small>/ 10 人以内</small></div>
+        </article>
+        <article class="card product-card" data-cat="数据" data-title="综免费综合数据看板 免费产品">
+          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=700&q=70" alt="综免费综合数据看板免费产品的可视化图表" loading="lazy" width="700" height="394">
+          <span class="tag tag-green">数据分析</span>
+          <h3>数据看板 Lite</h3>
+          <p>接入表格与表单数据，自动生成折线、柱状与漏斗图。免费产品每月可刷新 200 次，满足日常经营复盘。</p>
+          <div class="price">￥0 <small>/ 200 次刷新</small></div>
+        </article>
+        <article class="card product-card" data-cat="创作" data-title="综合产品素材库 免费产品">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=700&q=70" alt="综合产品素材库免费产品中的代码与设计素材" loading="lazy" width="700" height="394">
+          <span class="tag">内容创作</span>
+          <h3>素材与模板库</h3>
+          <p>收录 800 套综合产品场景模板，含演示文稿、海报与网页版式，免费产品可商用下载，每周新增 20 套。</p>
+          <div class="price">￥0 <small>/ 每周更新</small></div>
+        </article>
+        <article class="card product-card" data-cat="客服" data-title="综免费综合智能客服 免费产品">
+          <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=700&q=70" alt="综免费综合智能客服免费产品的对话界面" loading="lazy" width="700" height="394">
+          <span class="tag tag-green">客户服务</span>
+          <h3>智能客服助手</h3>
+          <p>基于知识库自动回复常见问题，免费产品含 1 个机器人席位与每月 1000 次会话额度，可嵌入官网。</p>
+          <div class="price">￥0 <small>/ 1000 次会话</small></div>
+        </article>
+        <article class="card product-card" data-cat="协作 创作" data-title="综合产品表单收集 免费产品">
+          <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=700&q=70" alt="综合产品表单收集免费产品的填写与统计页面" loading="lazy" width="700" height="394">
+          <span class="tag">协作办公</span>
+          <h3>表单与问卷收集</h3>
+          <p>拖拽生成表单，实时汇总结果并导出 CSV。免费产品不限问卷数量，单份收集上限 500 份。</p>
+          <div class="price">￥0 <small>/ 500 份收集</small></div>
+        </article>
+        <article class="card product-card" data-cat="数据 客服" data-title="综免费综合客户画像 免费产品">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=700&q=70" alt="综免费综合客户画像免费产品的数据分析界面" loading="lazy" width="700" height="394">
+          <span class="tag tag-green">数据分析</span>
+          <h3>客户画像速览</h3>
+          <p>把订单与咨询记录整合为标签画像，免费产品支持 5000 条记录分析，帮助客服团队优先跟进高价值客户。</p>
+          <div class="price">￥0 <small>/ 5000 条记录</small></div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配的免费产品，换个关键词试试，或点击“全部”查看综免费综合完整清单。</p>
+    </div>
+  </section>
+
+  <section id="insight">
+    <div class="container">
+      <div class="section-head">
+        <h2>综免费综合：把免费产品连成工作流</h2>
+        <p>单项免费产品解决单点问题，综免费综合解决协作断层。以下四项能力构成综免费综合的核心价值。</p>
+      </div>
+      <ul class="feature-list">
+        <li>
+          <span class="ico">01</span>
+          <div>
+            <h3>统一账号，一次登录贯通全部免费产品</h3>
+            <p>综合产品账号可同时开通协作、数据、创作与客服模块，无需重复注册。综免费综合用户在模块间切换时保留草稿与历史记录，减少上下文丢失。</p>
+          </div>
+        </li>
+        <li>
+          <span class="ico">02</span>
+          <div>
+            <h3>数据互通，免费产品之间不再搬来搬去</h3>
+            <p>表单收集的数据可直接进入数据看板，客服对话可沉淀为客户画像标签。综合产品通过统一数据层打通免费产品，综免费综合用户可自定义字段映射。</p>
+          </div>
+        </li>
+        <li>
+          <span class="ico">03</span>
+          <div>
+            <h3>额度共享，综免费综合按团队实际用量分配</h3>
+            <p>免费产品额度可在团队内灵活调配，忙时向数据模块倾斜，闲时回收给创作模块。综免费综合控制台提供用量预警，避免关键流程因额度耗尽中断。</p>
+          </div>
+        </li>
+        <li>
+          <span class="ico">04</span>
+          <div>
+            <h3>迁移无痛，从免费产品平滑升级到综免费综合</h3>
+            <p>升级不改变链接结构、不重置权限，免费产品中累积的内容与设置原样保留。综合产品支持随时回退至免费产品档位，数据完整留存。</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="alt-bg" id="case">
+    <div class="container">
+      <div class="section-head">
+        <h2>应用场景：不同团队如何用综合产品起步</h2>
+        <p>从三人内容小组到百人服务团队，综合产品与综免费综合的组合方式随规模变化。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <span class="tag">内容小组 · 3 人</span>
+          <h3>用免费产品跑通选题到发布</h3>
+          <p>选题阶段用表单收集读者反馈，创作阶段调用素材库模板，发布后通过数据看板观察阅读曲线。三个免费产品在综合产品账号内衔接，月度综免费综合账单长期保持为零。</p>
+          <p class="meta">关键收益：零成本起步 · 全流程可视</p>
+        </article>
+        <article class="card">
+          <span class="tag tag-green">电商客服 · 15 人</span>
+          <h3>综免费综合支撑大促咨询洪峰</h3>
+          <p>日常使用智能客服助手免费产品处理标准问题，大促前通过综免费综合临时提升会话额度，并启用客户画像速览优先响应复购用户。综合产品控制台提前七天给出容量提醒。</p>
+          <p class="meta">关键收益：弹性扩容 · 响应提速 40%</p>
+        </article>
+        <article class="card">
+          <span class="tag">区域服务商 · 60 人</span>
+          <h3>综合产品统一多门店数据口径</h3>
+          <p>各门店先用免费产品独立记录，再由综免费综合汇总到总部看板。统一字段与权限后，周报从人工拼接变为自动生成，综合产品目录中的模板确保各店格式一致。</p>
+          <p class="meta">关键收益：口径统一 · 周报省时 6 小时</p>
+        </article>
+        <article class="card">
+          <span class="tag tag-green">公益机构 · 8 人</span>
+          <h3>免费产品满足合规与协作双需求</h3>
+          <p>志愿者招募用表单收集，活动资料存于协作空间，捐赠者沟通记录进入客服模块。综合产品的免费产品档位覆盖全部日常需要，综免费综合仅在年度审计期间短期启用。</p>
+          <p class="meta">关键收益：预算可控 · 资料可追溯</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="article">
+    <div class="container">
+      <div class="section-head">
+        <h2>深度解读：如何评估一套综合产品是否值得长期使用</h2>
+        <p>选型不是比功能清单长短，而是看免费产品能否支撑真实流程、综免费综合能否在规模变化时平滑接手。</p>
+      </div>
+      <div class="article-box">
+        <div class="article-meta">
+          <span>综合产品研究院</span>
+          <span>2026 年 12 月 3 日</span>
+          <span>阅读约 6 分钟</span>
+          <span>综免费综合专题</span>
+        </div>
+        <h3>一、先看免费产品的边界，而不是功能数量</h3>
+        <p>很多团队在评估综合产品时，习惯把功能清单逐项打勾，却忽略了一个更关键的问题：免费产品的限制究竟落在哪里。合理的免费产品应当在核心流程上保持完整，只在并发、存储或调用次数上设限。这样的设计意味着团队可以先用免费产品完整跑一遍业务闭环，再决定是否引入综免费综合的扩展能力。如果免费产品在关键步骤就需要付费解锁，那么所谓免费试用就失去了验证价值。</p>
+        <p>综合产品目录为每个免费产品标注了限制维度，包括人数上限、存储空间、月度调用量与导出权限。采购前逐项对照团队现状，通常能在十分钟内判断这套免费产品是否够用。</p>
+        <h3>二、综免费综合的价值在于减少切换成本</h3>
+        <p>当团队同时使用四五个独立工具时，真正的损耗往往不是订阅费，而是人在系统之间搬运信息的时间。综免费综合把这些工具纳入同一账号与同一数据层，让表单数据直接流向看板、客服记录回流为客户标签。综合产品在这一点上的做法是：所有免费产品共享统一身份，权限变更一次生效，避免出现离职成员仍持有某个模块访问权的情况。</p>
+        <p>另一个常被忽视的细节是回退能力。业务有淡旺季，团队规模也会波动。综免费综合支持在低峰期回退到免费产品档位，且不删除历史数据，这让预算控制变得可预期，而不是只能单向升级。</p>
+        <h3>三、用三个月做一次真实场景验证</h3>
+        <p>建议把验证拆成三个阶段。第一个月只启用免费产品，记录每周实际使用频次与卡点；第二个月挑一个真实项目接入综免费综合，观察数据互通是否顺畅；第三个月复盘额度使用曲线，判断是否存在长期闲置的模块。综合产品提供用量报表，可直接导出这三个月的对比数据，作为续费或调整方案的依据。</p>
+        <p>需要提醒的是，验证期间尽量保持流程不变，只替换工具。如果同时改动流程与工具，很难判断问题出在哪一环。综合产品的实施顾问通常会建议团队先冻结现有流程两周，再逐步引入免费产品中的自动化能力。</p>
+        <div class="actions">
+          <button class="action-btn" id="likeBtn" type="button" aria-pressed="false">👍 有帮助 <span id="likeCount">128</span></button>
+          <button class="action-btn" id="favBtn" type="button" aria-pressed="false">☆ 收藏</button>
+          <button class="action-btn" id="copyBtn" type="button">🔗 复制链接</button>
+          <button class="action-btn" id="shareBtn" type="button">📤 分享提示</button>
+          <button class="action-btn" id="reportBtn" type="button">🚩 举报反馈</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="band">
+        <div><strong>120+</strong><span>综合产品目录条目</span></div>
+        <div><strong>48</strong><span>开放免费产品</span></div>
+        <div><strong>3.6 万</strong><span>综免费综合用户</span></div>
+        <div><strong>4.8 / 5</strong><span>用户满意度评分</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt-bg">
+    <div class="container">
+      <div class="section-head">
+        <h2>常见问题</h2>
+        <p>关于综合产品、免费产品与综免费综合的高频疑问，点击问题即可展开。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">免费产品到期后会怎样？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>免费产品没有固定到期日，只要团队规模与用量在额度内即可长期使用。若超出额度，综合产品会提前七天提醒，可选择清理数据或升级综免费综合，历史内容不会被删除。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">综免费综合和免费产品是两套系统吗？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>不是。综免费综合是同一套综合产品控制台中的扩展档位，账号、链接与权限完全一致。升级只是解锁更高额度与跨模块数据映射，不涉及系统迁移。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">免费产品中的数据能导出吗？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>可以。综合产品支持将表单、文档与看板数据导出为 CSV 与常见办公格式，免费产品档位每月可导出十次，综免费综合用户不限次数。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">小团队适合直接上综免费综合吗？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>建议先用免费产品跑满一个月，确认卡点确实来自额度或数据不通，再启用综免费综合。多数十人以内团队在免费产品档位即可满足日常协作。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何申请把自有产品加入综合产品目录？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>点击页面右下角的“立即体验”提交产品资料，审核团队会在五个工作日内反馈。通过后产品将以免费产品或综免费综合合作模块的形式展示，并标注适用场景。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="container">
+      <div class="section-head">
+        <h2>开始使用综合产品</h2>
+        <p>无论先试用免费产品，还是直接规划综免费综合方案，都可以在同一入口完成注册与配置。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <h3>第一步：注册综合产品账号</h3>
+          <p>填写团队名称与人数，系统自动推荐匹配的免费产品组合，并生成初始工作区。</p>
+        </article>
+        <article class="card">
+          <h3>第二步：开通免费产品</h3>
+          <p>在控制台勾选所需模块，一键开通，无需绑定支付方式，额度与权限即时生效。</p>
+        </article>
+        <article class="card">
+          <h3>第三步：按需启用综免费综合</h3>
+          <p>当用量接近上限或需要跨模块数据映射时，在同一控制台切换档位，全程无需重新导入数据。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h4>综合产品</h4>
+        <p style="font-size:.9rem;color:#aebbd0">综合产品官方平台，汇聚免费产品与综免费综合能力，帮助团队以更低成本完成选型、试用与落地。</p>
+      </div>
+      <div>
+        <h4>产品目录</h4>
+        <ul>
+          <li><a href="#free">免费产品清单</a></li>
+          <li><a href="#service">综合产品服务</a></li>
+          <li><a href="#insight">综免费综合能力</a></li>
+          <li><a href="#case">应用场景</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>资源</h4>
+        <ul>
+          <li><a href="#article">选型深度解读</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">开通指引</a></li>
+          <li><a href="#top">回到首页</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与关注</h4>
+        <ul>
+          <li><a href="#join">提交产品合作</a></li>
+          <li><a href="#faq">获取使用支持</a></li>
+          <li><a href="#top">订阅产品动态</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 综合产品 · 免费产品与综免费综合服务平台</span>
+      <span>综合产品 · 免费产品 · 综免费综合</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modal-join" role="dialog" aria-modal="true" aria-labelledby="joinTitle">
+  <div class="modal">
+    <button class="close" type="button" data-close aria-label="关闭弹窗">×</button>
+    <h3 id="joinTitle">开通综合产品体验账号</h3>
+    <p>留下团队名称与联系方式，我们将为你推荐匹配的免费产品组合，并说明综免费综合的适用条件。</p>
+    <form id="joinForm">
+      <input type="text" name="team" placeholder="团队名称" required aria-label="团队名称">
+      <input type="email" name="email" placeholder="联系邮箱" required aria-label="联系邮箱">
+      <textarea name="note" rows="3" placeholder="想优先试用哪些免费产品？"></textarea>
+      <button class="btn btn-primary" type="submit" style="width:100%">提交申请</button>
+    </form>
+  </div>
+</div>
+
+<div class="modal-mask" id="modal-report" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal">
+    <button class="close" type="button" data-close aria-label="关闭弹窗">×</button>
+    <h3 id="reportTitle">举报与反馈</h3>
+    <p>如发现综合产品页面或免费产品信息有误，请简要说明，我们会尽快核实。</p>
+    <form id="reportForm">
+      <input type="text" name="reason" placeholder="反馈主题" required aria-label="反馈主题">
+      <textarea name="detail" rows="3" placeholder="具体描述"></textarea>
+      <button class="btn btn-accent" type="submit" style="width:100%">提交反馈</button>
+    </form>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "综合产品",
+  "alternateName": ["免费产品", "综免费综合"],
+  "url": "https://www.zonghechanpin.example/",
+  "description": "综合产品官方站点，汇聚免费产品与综免费综合服务，提供免费试用、产品评测与选型指引。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "综合产品",
+    "url": "https://www.zonghechanpin.example/",
+    "description": "提供综合产品目录、免费产品试用与综免费综合扩展服务的品牌平台。"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.zonghechanpin.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  menuToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 免费产品搜索与标签筛选 */
+  var searchInput = document.getElementById('productSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#productGrid .product-card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat') || '';
+      var title = (card.getAttribute('data-title') || '') + ' ' + card.textContent.toLowerCase();
+      var catOk = activeFilter === 'all' || cat.indexOf(activeFilter) !== -1;
+      var qOk = !q || title.toLowerCase().indexOf(q) !== -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    showToast(searchInput.value.trim() ? '已按关键词筛选免费产品' : '已显示全部免费产品');
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); showToast('已按关键词筛选免费产品'); }
+  });
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  likeBtn.addEventListener('click', function(){
+    var pressed = likeBtn.getAttribute('aria-pressed') === 'true';
+    var n = parseInt(likeCount.textContent, 10) || 0;
+    if(pressed){
+      likeBtn.setAttribute('aria-pressed','false');
+      likeCount.textContent = n - 1;
+      showToast('已取消点赞');
+    } else {
+      likeBtn.setAttribute('aria-pressed','true');
+      likeCount.textContent = n + 1;
+      showToast('感谢认可，点赞已记录');
+    }
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  favBtn.addEventListener('click', function(){
+    var pressed = favBtn.getAttribute('aria-pressed') === 'true';
+    favBtn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+    favBtn.textContent = pressed ? '☆ 收藏' : '★ 已收藏';
+    showToast(pressed ? '已从收藏移除' : '已加入收藏，可在综合产品账号查看');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href.split('#')[0] + '#article';
+    function done(){ showToast('链接已复制到剪贴板'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(done);
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); }catch(e){}
+      document.body.removeChild(ta);
+      done();
+    }
+  });
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:document.title, url:window.location.href}).catch(function(){});
+    } else {
+      showToast('可复制页面链接分享给同事，或在浏览器菜单中选择分享');
+    }
+  });
+
+  /* 举报反馈弹窗 */
+  var reportBtn = document.getElementById('reportBtn');
+  reportBtn.addEventListener('click', function(){ openModal('modal-report'); });
+
+  /* 通用弹窗 */
+  function openModal(id){
+    var m = document.getElementById(id);
+    if(!m) return;
+    m.classList.add('show');
+    var first = m.querySelector('input, textarea, button');
+    if(first) first.focus();
+  }
+  function closeModal(m){ m.classList.remove('show'); }
+  document.querySelectorAll('[data-modal]').forEach(function(btn){
+    btn.addEventListener('click', function(){ openModal(btn.getAttribute('data-modal')); });
+  });
+  document.querySelectorAll('[data-close]').forEach(function(btn){
+    btn.addEventListener('click', function(){ closeModal(btn.closest('.modal-mask')); });
+  });
+  document.querySelectorAll('.modal-mask').forEach(function(mask){
+    mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(mask); });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal-mask.show').forEach(closeModal);
+    }
+  });
+
+  document.getElementById('joinForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal(document.getElementById('modal-join'));
+    showToast('申请已提交，我们将在两个工作日内联系你');
+    this.reset();
+  });
+  document.getElementById('reportForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal(document.getElementById('modal-report'));
+    showToast('反馈已收到，感谢你的监督');
+    this.reset();
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var answer = item.querySelector('.faq-a');
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        if(other !== item){
+          other.classList.remove('open');
+          other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+          other.querySelector('.faq-a').style.maxHeight = '0px';
+        }
+      });
+      if(expanded){
+        q.setAttribute('aria-expanded','false');
+        item.classList.remove('open');
+        answer.style.maxHeight = '0px';
+      } else {
+        q.setAttribute('aria-expanded','true');
+        item.classList.add('open');
+        answer.style.maxHeight = answer.scrollHeight + 40 + 'px';
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
